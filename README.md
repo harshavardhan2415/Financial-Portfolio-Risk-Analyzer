@@ -1,4 +1,4 @@
-# AI Credit Risk & Loan Portfolio Analytics (Excel)
+# Credit Risk & Loan Portfolio Analytics (Excel)
 
 ## Dashboard Preview
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-AI Credit Risk & Loan Portfolio Analytics is an end-to-end Microsoft Excel project that analyzes loan portfolio performance, borrower characteristics, and credit risk. The project transforms raw loan data into an interactive dashboard using Power Query, Excel formulas, PivotTables, and PivotCharts, enabling stakeholders to monitor lending performance and make data-driven decisions.
+Credit Risk & Loan Portfolio Analytics is an end-to-end Microsoft Excel project that analyzes loan portfolio performance, borrower characteristics, and credit risk. The project transforms raw loan data into an interactive dashboard using Power Query, Excel formulas, PivotTables, and PivotCharts, enabling stakeholders to monitor lending performance and support data-driven decision-making.
 
 ---
 
@@ -142,7 +142,7 @@ The dashboard provides an interactive view of the loan portfolio using PivotChar
 ## Repository Structure
 
 ```text
-AI-Credit-Risk-Loan-Portfolio-Analytics/
+Credit-Risk-Loan-Portfolio-Analytics/
 │
 ├── data/
 │   └── loan_dataset.csv
@@ -172,3 +172,8 @@ AI-Credit-Risk-Loan-Portfolio-Analytics/
 * Data Visualization
 * Credit Risk Analysis
 * Analytical Thinking
+---
+
+## 📄 License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
