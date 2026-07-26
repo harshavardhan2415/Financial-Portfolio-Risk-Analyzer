@@ -1,4 +1,4 @@
-# Credit Risk & Loan Portfolio Analytics (Excel)
+# Credit Risk & Loan Portfolio Analytics with AI (Excel + Machine Learning)
 
 ## Dashboard Preview
 
@@ -8,15 +8,17 @@
 
 ## Overview
 
-Credit Risk & Loan Portfolio Analytics is an end-to-end Microsoft Excel project that analyzes loan portfolio performance, borrower characteristics, and credit risk. The project transforms raw loan data into an interactive dashboard using Power Query, Excel formulas, PivotTables, and PivotCharts, enabling stakeholders to monitor lending performance and support data-driven decision-making.
+Credit Risk & Loan Portfolio Analytics with AI is an end-to-end analytics project that combines Microsoft Excel and Machine Learning to analyze loan portfolio performance, borrower characteristics, and credit risk. The project integrates Excel-based business analytics with an XGBoost credit risk prediction model to support data-driven lending decisions.
+
+The workflow begins with data cleaning and transformation in Power Query, followed by interactive dashboard development in Excel. Machine learning is then used to estimate the probability of loan default, providing predictive insights that complement traditional portfolio analysis.
 
 ---
 
 ## Business Problem
 
-Financial institutions manage thousands of loans and need efficient ways to monitor portfolio health, identify high-risk borrowers, and understand lending trends. Manual analysis is time-consuming and prone to errors.
+Financial institutions manage thousands of loans and need efficient ways to monitor portfolio health, identify high-risk borrowers, and make informed lending decisions. Traditional dashboards explain historical portfolio performance but cannot estimate future default risk.
 
-This project provides an interactive Excel dashboard that helps users analyze loan performance, borrower profiles, default trends, and lending patterns through dynamic visualizations and filters.
+This project combines interactive Excel analytics with machine learning to help users analyze lending performance, understand borrower behavior, and identify borrowers with a high predicted probability of default.
 
 ---
 
@@ -26,11 +28,15 @@ This project provides an interactive Excel dashboard that helps users analyze lo
 * Analyze borrower demographics and loan characteristics.
 * Monitor default trends across different loan segments.
 * Calculate key lending KPIs.
-* Develop an interactive dashboard for business users.
+* Build an interactive Excel dashboard.
+* Predict loan default risk using Machine Learning.
+* Identify borrowers with the highest predicted default probability.
 
 ---
 
 ## Tools & Technologies
+
+### Business Analytics
 
 * Microsoft Excel
 * Power Query
@@ -38,6 +44,17 @@ This project provides an interactive Excel dashboard that helps users analyze lo
 * PivotTables
 * PivotCharts
 * Slicers
+
+### Machine Learning
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* XGBoost
+* SHAP
+* Joblib
+* Jupyter Notebook
 
 ---
 
@@ -52,12 +69,9 @@ The raw loan dataset was imported into Power Query and transformed before analys
 * Cleaned and prepared the dataset for analysis
 * Loaded transformed data into an Excel Table (LoanData)
 
-
-
-
-
 ![Power Query Workflow](dashboard_images/power_query.png)
 
+---
 
 # 📐 Excel Formula Implementation
 
@@ -77,7 +91,7 @@ The **Calculations** sheet was used to build dynamic KPIs using Excel formulas.
 
 ---
 
-# 📊 PivotTables & PivotCharts
+# PivotTables & PivotCharts
 
 PivotTables summarize the cleaned dataset and serve as the data source for dashboard visualizations.
 
@@ -90,6 +104,27 @@ PivotTables summarize the cleaned dataset and serve as the data source for dashb
 * Interest Rate Analysis
 
 ![PivotTables](dashboard_images/pivottables.png)
+
+---
+
+# Machine Learning Pipeline
+
+The project extends traditional Excel analytics by incorporating an end-to-end machine learning workflow for credit risk prediction.
+
+### Workflow
+
+* AI Data Preprocessing
+* Feature Engineering
+* XGBoost Model Training
+* Model Evaluation
+* SHAP Explainability
+* Default Probability Prediction
+
+### Model Output
+
+* Predicted Loan Status
+* Default Probability Score
+* High-Risk Borrower Identification
 
 ---
 
@@ -116,9 +151,17 @@ The dashboard provides an interactive view of the loan portfolio using PivotChar
 * Interactive Slicers
 * Business Insights
 
+### AI Dashboard Features
+
+* Default Probability Distribution
+* Top High-Risk Borrowers
+* Predicted Credit Risk Insights
+
 ---
 
 ## Business Questions Answered
+
+### Portfolio Analytics
 
 * Which loan grades receive the highest number of applications?
 * Which loan purposes dominate the portfolio?
@@ -126,16 +169,38 @@ The dashboard provides an interactive view of the loan portfolio using PivotChar
 * How do interest rates vary across loan grades?
 * How does borrower income relate to loan amounts?
 
+### Predictive Analytics
+
+* Which borrowers have the highest predicted default probability?
+* Which loan applications should be prioritized for review?
+* How is predicted default risk distributed across the loan portfolio?
+
+---
+
+## Project Workflow
+
+1. Data Cleaning using Power Query
+2. Excel Data Modeling
+3. KPI Calculation using Excel Functions
+4. PivotTable & PivotChart Analysis
+5. Interactive Dashboard Development
+6. Machine Learning Data Preparation
+7. XGBoost Credit Risk Prediction
+8. Model Evaluation
+9. Explainable AI using SHAP
+
 ---
 
 ## Key Features
 
 * End-to-end Excel analytics workflow
-* Automated data transformation using Power Query
-* Dynamic KPI calculations
-* Interactive dashboard with slicers
+* Automated ETL using Power Query
+* Interactive KPI dashboard
 * Business-oriented loan portfolio analysis
-* Clear data visualization for decision-making
+* Machine learning-based credit risk prediction
+* Borrower default probability estimation
+* Explainable AI using SHAP
+* Business-focused decision support
 
 ---
 
@@ -145,7 +210,19 @@ The dashboard provides an interactive view of the loan portfolio using PivotChar
 Credit-Risk-Loan-Portfolio-Analytics/
 │
 ├── data/
-│   └── loan_dataset.csv
+│   ├── loan_dataset.csv
+│   ├── processed/
+│   └── predictions.csv
+│
+├── notebooks/
+│   ├── 01_ai_data_preprocessing.ipynb
+│   ├── 02_feature_engineering.ipynb
+│   ├── 03_xgboost_training.ipynb
+│   ├── 04_model_evaluation.ipynb
+│   └── 05_shap_explainability.ipynb
+│
+├── models/
+│   └── xgboost_model.pkl
 │
 ├── dashboard_images/
 │   ├── dashboard.png
@@ -154,12 +231,15 @@ Credit-Risk-Loan-Portfolio-Analytics/
 │   └── pivottables.png
 │
 ├── AI_Credit_Risk_Loan_Portfolio_Analytics.xlsx
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 ---
 
 ## Skills Demonstrated
+
+### Excel & Analytics
 
 * Data Cleaning & Transformation
 * Power Query (ETL)
@@ -170,10 +250,19 @@ Credit-Risk-Loan-Portfolio-Analytics/
 * Dashboard Design
 * Business Analytics
 * Data Visualization
-* Credit Risk Analysis
-* Analytical Thinking
+
+### Machine Learning
+
+* Feature Engineering
+* Classification Modeling
+* XGBoost
+* Credit Risk Prediction
+* Model Evaluation
+* SHAP Explainability
+* Predictive Analytics
+
 ---
 
-## 📄 License
+## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See the **LICENSE** file for details.

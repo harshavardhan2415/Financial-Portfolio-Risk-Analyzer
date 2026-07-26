@@ -1,0 +1,12 @@
+Feature,SHAP Importance
+loan_grade,0.84175974
+loan_percent_income,0.7785213
+person_income,0.75912136
+person_home_ownership,0.59701777
+loan_intent,0.50900555
+loan_int_rate,0.26188815
+loan_amnt,0.16453387
+person_emp_length,0.1359386
+person_age,0.096944526
+cb_person_cred_hist_length,0.046028316
+cb_person_default_on_file,0.0362582
