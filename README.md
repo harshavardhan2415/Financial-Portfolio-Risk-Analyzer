@@ -156,7 +156,7 @@ The dashboard provides an interactive view of the loan portfolio using PivotChar
 * Default Probability Distribution
 * Top High-Risk Borrowers
 * Predicted Credit Risk Insights
-
+![AI DASHBOARD](dashboard_images/Ai_dashboard.png)
 ---
 
 ## Business Questions Answered
